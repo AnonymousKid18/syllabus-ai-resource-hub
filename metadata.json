@@ -1,0 +1,5 @@
+{
+  "name": "Syllabus AI Resource Hub",
+  "description": "Upload your syllabus screenshot to automatically extract topics and get curated YouTube videos, articles, and documentation links.",
+  "requestFramePermissions": []
+}
